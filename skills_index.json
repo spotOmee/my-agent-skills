@@ -2,7 +2,7 @@
   "version": "2.0",
   "repo": "my-agent-skills",
   "owner": "spotOmee",
-  "total_repositories": 144,
+  "total_repositories": 145,
   "total_categories": 21,
   "routing_map": {
     "design": {
@@ -270,9 +270,11 @@
           "bolt",
           "engineering",
           "ship",
-          "review"
+          "review",
+          "100x",
+          "formal verification"
         ],
-        "repository_count": 4
+        "repository_count": 5
       },
       "mobile_frameworks": {
         "headline": "Development: Cross-Platform Mobile Frameworks",

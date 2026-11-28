@@ -2,9 +2,9 @@
 
 [![skills.sh compatible](https://img.shields.io/badge/skills.sh-compatible-00D084?style=flat-square&logo=terminal)](https://skills.sh)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
-[![Active Skills](https://img.shields.io/badge/skills-144%20verified-orange.svg?style=flat-square)](skills_index.json)
+[![Active Skills](https://img.shields.io/badge/skills-145%20verified-orange.svg?style=flat-square)](skills_index.json)
 
-> Curated index of 144 high-craft developer, design, AI agent, video, marketing, and security skills for autonomous coding agents with commit-pinned ephemeral routing.
+> Curated index of 145 high-craft developer, design, AI agent, video, marketing, and security skills for autonomous coding agents with commit-pinned ephemeral routing.
 
 ## ⚡ One-Step Activation (Copy & Paste into Your Coding Agent)
 
@@ -44,7 +44,7 @@ This repository serves as the single source of truth for all verified agent skil
 | **Development & Engineering** | `architecture` | Deep module interfaces, clean seams, testable boundaries, TypeScript craft, and build-your-own fundamentals. | **4** | [View Manifest](categories/development/architecture/README.md) |
 | **Development & Engineering** | `backend-api` | Convex real-time reactive databases, Next.js App Router patterns, and production-grade full-stack architecture. | **7** | [View Manifest](categories/development/backend-api/README.md) |
 | **Development & Engineering** | `mobile-frameworks` | Expo SDK, EAS build & update pipelines, file-based routing, and native mobile notification handlers. | **2** | [View Manifest](categories/development/mobile-frameworks/README.md) |
-| **Development & Engineering** | `tools-testing` | Full-lifecycle engineering review, automated browser QA, YC office hours forcing questions, and in-browser dev environments. | **4** | [View Manifest](categories/development/tools-testing/README.md) |
+| **Development & Engineering** | `tools-testing` | Full-lifecycle engineering review, automated browser QA, YC office hours forcing questions, and in-browser dev environments. | **5** | [View Manifest](categories/development/tools-testing/README.md) |
 | **Marketing & Growth** | `distribution-outreach` | Cold email copywriting, LinkedIn organic reach, Reddit market intelligence, startup launch hubs, and creator economics. | **8** | [View Manifest](categories/marketing-growth/distribution-outreach/README.md) |
 | **Marketing & Growth** | `seo-analytics` | AI search visibility audits, keyword clustering, Ahrefs telemetry, technical SEO, and programmatic search architecture. | **3** | [View Manifest](categories/marketing-growth/seo-analytics/README.md) |
 | **Media & Video** | `code-to-video` | Create real MP4 videos and kinetic motion sequences programmatically using React, HTML/CSS, and Hyperframes. | **7** | [View Manifest](categories/media-video/code-to-video/README.md) |
@@ -61,7 +61,7 @@ This repository serves as the single source of truth for all verified agent skil
 
 ## Master Skill & Repository Directory
 
-Complete inventory of all **144 unique repositories** with verified commit SHAs:
+Complete inventory of all **145 unique repositories** with verified commit SHAs:
 
 | Skill Name | Repository Link | Category | Description & Verified Commit |
 | :--- | :--- | :--- | :--- |
@@ -74,6 +74,7 @@ Complete inventory of all **144 unique repositories** with verified commit SHAs:
 | **appllama-skills** | [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) | `design/app-ui-ux` | Full-stack mobile app design and code generation skills tailored for Appllama agents and cross-platform apps. (`sha: dd5caae`) |
 | **threejs-skills** | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | `design/3d-animation` | Comprehensive Three.js 3D skills: shaders, materials, lighting, cameras, post-processing, and scene optimization. (`sha: 0e18186`) |
 | **ComfyUI** | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | `media-video/video-editing` | Modular, node-based diffusion pipeline for advanced image and video generation workflows. (`sha: e9afbcc`) |
+| **100x-engineer-skill** | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | `development/tools-testing` | Formal verification coding agent skill turning prompts into verified, production-ready code with per-block state checks, proof ledgers, and dual-model review. (`sha: 007fe8e`) |
 | **swarm-cursors** | [DhvanilPatel/swarm-cursors](https://github.com/DhvanilPatel/swarm-cursors) | `design/3d-animation` | Multi-agent collaborative animated cursor and presence indicators for real-time multiplayer interfaces. (`sha: eef4b5e`) |
 | **ponytail** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `development/architecture` | Senior dev philosophy: minimum effective change, zero over-engineering, YAGNI, and crisp single-read reviews. (`sha: 96608e0`) |
 | **modern-web-guidance-src** | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | `design/web-design` | Official Google Chrome guidance on modern web performance, Core Web Vitals, accessibility, and modern APIs. (`sha: 5e5cd33`) |
