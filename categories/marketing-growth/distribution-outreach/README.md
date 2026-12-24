@@ -5,7 +5,7 @@
 
 | Skill Name | Repository Link | Description & Verified Commit |
 | :--- | :--- | :--- |
-| **Agent-Reach** | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Read-only platform intelligence for YouTube, Bilibili, X/Twitter, Reddit, GitHub, Boss, and Xiaohongshu. (`sha: c70ae6d`) |
+| **Agent-Reach** | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Read-only platform intelligence for YouTube, Bilibili, X/Twitter, Reddit, GitHub, Boss, and Xiaohongshu. (`sha: 1571cbd`) |
 | **career-ops** | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | Career development skills: resume tailoring, interview prep, job application tracking, and career operations. (`sha: 96fa39b`) |
 | **marketingskills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Corey Haines' marketing skills: landing page conversion, cold email copywriting, ad creatives, and A/B testing. (`sha: 1f83744`) |
 | **skills** | [flowkit-labs/skills](https://github.com/flowkit-labs/skills) | Flowkit automation skills: Reddit community research, sentiment extraction, and website building. (`sha: ec2c807`) |
