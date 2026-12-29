@@ -10,10 +10,12 @@
 | **shadcn-ui-mcp-server** | [Jpisnice/shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) | MCP server providing intelligent search, component discovery, and installation for shadcn/ui. (`sha: 30efb8a`) |
 | **watermelon-platform** | [WatermelonCorp/watermelon-platform](https://github.com/WatermelonCorp/watermelon-platform) | Watermelon UI platform component kit and high-performance design system primitives. (`sha: c4c2677`) |
 | **pretext** | [chenglou/pretext](https://github.com/chenglou/pretext) | Lightweight, zero-dependency Pretext-native HTML/CSS dynamic layout and reflow engine with zero overhead. (`sha: 0d102a5`) |
+| **css-doodle** | [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) | Web component for generative visual art, CSS patterns, and creative coding directly in stylesheets. (`sha: 3b5b91e`) |
 | **ui** | [elevenlabs/ui](https://github.com/elevenlabs/ui) | ElevenLabs audio-first web UI components, waveform visualizers, voice agent widgets, and reactive controls. (`sha: 3a28eba`) |
 | **sonner** | [emilkowalski/sonner](https://github.com/emilkowalski/sonner) | An opinionated, silky-smooth toast notification component for React with spring animations and stacked gestures. (`sha: 8e4662b`) |
 | **vaul** | [emilkowalski/vaul](https://github.com/emilkowalski/vaul) | Unstyled, highly performant iOS-style drawer / bottom sheet component for React with physics-based gesture handling. (`sha: 3e97aac`) |
 | **heroui** | [heroui-inc/heroui](https://github.com/heroui-inc/heroui) | HeroUI (formerly NextUI) accessible, themeable React and React Native component library for elegant interfaces. (`sha: 301d659`) |
+| **looseleaf** | [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) | Hand-drawn paper-aesthetic shadcn/ui registry: 123 accessible React + Radix + Tailwind v4 components and 61 blocks. (`sha: 4bdb647`) |
 | **impeccable** | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Frontend design craft checklist ensuring visual hierarchy, baseline rhythm, micro-typography, and polished details. (`sha: d41d986`) |
 | **pdfcn** | [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn) | PDF generation toolkit styled with shadcn aesthetic and modern typographic hierarchy. (`sha: 1f0cd8a`) |
 | **ui** | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | Beautifully designed accessible components built with Radix UI and Tailwind CSS; the de-facto modern web design standard. (`sha: e62c943`) |

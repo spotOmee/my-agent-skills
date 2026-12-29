@@ -2,7 +2,7 @@
   "version": "2.0",
   "repo": "my-agent-skills",
   "owner": "spotOmee",
-  "total_repositories": 160,
+  "total_repositories": 172,
   "total_categories": 21,
   "routing_map": {
     "design": {
@@ -20,9 +20,12 @@
           "shadcn",
           "components",
           "toast",
-          "drawer"
+          "drawer",
+          "css-doodle",
+          "generative art",
+          "hand-drawn"
         ],
-        "repository_count": 14
+        "repository_count": 16
       },
       "app_ui_ux": {
         "headline": "Design: Mobile App UI/UX & Design Intelligence",
@@ -38,9 +41,12 @@
           "design system",
           "slop",
           "tokens",
-          "branding"
+          "branding",
+          "dimensional drawing",
+          "color mixing",
+          "map poster"
         ],
-        "repository_count": 13
+        "repository_count": 16
       },
       "3d_animation": {
         "headline": "Design: 3D Scenes & Interactive Web Animations",
@@ -56,9 +62,15 @@
           "shaders",
           "physics",
           "scroll",
-          "canvas"
+          "canvas",
+          "glsl",
+          "ascii",
+          "handwriting",
+          "isometric",
+          "pixel art",
+          "volumetric"
         ],
-        "repository_count": 22
+        "repository_count": 29
       },
       "apple_ui": {
         "headline": "Design: Apple & iOS UI",

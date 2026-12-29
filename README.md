@@ -2,9 +2,9 @@
 
 [![skills.sh compatible](https://img.shields.io/badge/skills.sh-compatible-00D084?style=flat-square&logo=terminal)](https://skills.sh)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
-[![Active Skills](https://img.shields.io/badge/skills-160%20verified-orange.svg?style=flat-square)](skills_index.json)
+[![Active Skills](https://img.shields.io/badge/skills-172%20verified-orange.svg?style=flat-square)](skills_index.json)
 
-> Curated index of 160 high-craft developer, design, AI agent, video, marketing, and security skills for autonomous coding agents with commit-pinned ephemeral routing.
+> Curated index of 172 high-craft developer, design, AI agent, video, marketing, and security skills for autonomous coding agents with commit-pinned ephemeral routing.
 
 > 🛠️ **Local Tools Inventory:** See [my_tool's/README.md](my_tool%27s/README.md) for all active CLI tools, repos, versions, and URLs.
 
@@ -39,10 +39,10 @@ This repository serves as the single source of truth for all verified agent skil
 | **AI & Multi-Agent Systems** | `agent-memory-eval` | Elephant-Goldfish long-context retention, multimodal RAG pipelines, agent safety gates, and evaluation arenas. | **8** | [View Manifest](categories/ai-agents/agent-memory-eval/README.md) |
 | **AI & Multi-Agent Systems** | `prompt-engineering` | Meta-prompt optimization, Google NotebookLM synthesis, anti-AI content styling, and LoRA fine-tuning. | **6** | [View Manifest](categories/ai-agents/prompt-engineering/README.md) |
 | **AI & Multi-Agent Systems** | `vision-multimodal` | Screen recording inspection, visual question answering with evidence, bounding-box detection, and OCR. | **2** | [View Manifest](categories/ai-agents/vision-multimodal/README.md) |
-| **Design & UI/UX** | `3d-animation` | Three.js 3D environments, WebGL shaders, GSAP timelines, Framer Motion springs, and kinetic micro-interactions. | **22** | [View Manifest](categories/design/3d-animation/README.md) |
-| **Design & UI/UX** | `app-ui-ux` | Mobile design systems, layout architecture, typography harmony, and heuristics that eliminate AI slop. | **13** | [View Manifest](categories/design/app-ui-ux/README.md) |
+| **Design & UI/UX** | `3d-animation` | Three.js 3D environments, WebGL shaders, GSAP timelines, Framer Motion springs, and kinetic micro-interactions. | **29** | [View Manifest](categories/design/3d-animation/README.md) |
+| **Design & UI/UX** | `app-ui-ux` | Mobile design systems, layout architecture, typography harmony, and heuristics that eliminate AI slop. | **16** | [View Manifest](categories/design/app-ui-ux/README.md) |
 | **Design & UI/UX** | `apple-ui` | Apple Human Interface Guidelines, iOS, iPadOS, macOS, visionOS, and SwiftUI craft for precision interfaces. | **2** | [View Manifest](categories/design/apple-ui/README.md) |
-| **Design & UI/UX** | `web-design` | Accessible design systems, Radix UI, Tailwind CSS, component kits, and publication-quality web interfaces. | **14** | [View Manifest](categories/design/web-design/README.md) |
+| **Design & UI/UX** | `web-design` | Accessible design systems, Radix UI, Tailwind CSS, component kits, and publication-quality web interfaces. | **16** | [View Manifest](categories/design/web-design/README.md) |
 | **Development & Engineering** | `architecture` | Deep module interfaces, clean seams, testable boundaries, TypeScript craft, and build-your-own fundamentals. | **4** | [View Manifest](categories/development/architecture/README.md) |
 | **Development & Engineering** | `backend-api` | Convex real-time reactive databases, Next.js App Router patterns, and production-grade full-stack architecture. | **7** | [View Manifest](categories/development/backend-api/README.md) |
 | **Development & Engineering** | `mobile-frameworks` | Expo SDK, EAS build & update pipelines, file-based routing, and native mobile notification handlers. | **2** | [View Manifest](categories/development/mobile-frameworks/README.md) |
@@ -63,7 +63,7 @@ This repository serves as the single source of truth for all verified agent skil
 
 ## Master Skill & Repository Directory
 
-Complete inventory of all **160 unique repositories** with verified commit SHAs:
+Complete inventory of all **172 unique repositories** with verified commit SHAs:
 
 | Skill Name | Repository Link | Category | Description & Verified Commit |
 | :--- | :--- | :--- | :--- |
@@ -77,6 +77,7 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **skills** | [Clipwing/skills](https://github.com/Clipwing/skills) | `media-video/video-editing` | Motion-video sound-design skills including real-sfx (frame-accurate recorded SFX placement with 78 CC0 UI sounds) and hyperframes-to-after-effects. (`sha: edbefcb`) |
 | **threejs-skills** | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | `design/3d-animation` | Comprehensive Three.js 3D skills: shaders, materials, lighting, cameras, post-processing, and scene optimization. (`sha: 0e18186`) |
 | **ComfyUI** | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | `media-video/video-editing` | Modular, node-based diffusion pipeline for advanced image and video generation workflows. (`sha: e9afbcc`) |
+| **canvas-ui** | [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) | `design/3d-animation` | Creative canvas component library running real-time WebGL/GLSL effects over real HTML for React, Vue, Svelte, and vanilla JS. (`sha: bf97df3`) |
 | **100x-engineer-skill** | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | `development/tools-testing` | Formal verification coding agent skill turning prompts into verified, production-ready code with per-block state checks, proof ledgers, and dual-model review. (`sha: 007fe8e`) |
 | **swarm-cursors** | [DhvanilPatel/swarm-cursors](https://github.com/DhvanilPatel/swarm-cursors) | `design/3d-animation` | Multi-agent collaborative animated cursor and presence indicators for real-time multiplayer interfaces. (`sha: eef4b5e`) |
 | **ponytail** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `development/architecture` | Senior dev philosophy: minimum effective change, zero over-engineering, YAGNI, and crisp single-read reviews. (`sha: 96608e0`) |
@@ -109,6 +110,7 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **skills** | [anthropics/skills](https://github.com/anthropics/skills) | `ai-agents/agent-frameworks` | Anthropic's official agent skills: algorithmic art, brand guidelines, academy guides, and doc synthesis. (`sha: 1780c5e`) |
 | **claude-animation-skills** | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | `media-video/motion-graphics` | Claude Code animation skills for code walkthroughs, graph trajectories, map routes, and breakdown visuals. (`sha: 5dbea55`) |
 | **content-skills** | [artemnovitckii/content-skills](https://github.com/artemnovitckii/content-skills) | `ai-agents/prompt-engineering` | Content craft skills: anti-AI writing style, simplification, narrative tension, and storytelling. (`sha: 1c6e909`) |
+| **ascii** | [bas3line/ascii](https://github.com/bas3line/ascii) | `design/3d-animation` | Animated ASCII art library for web pages in TypeScript supporting React, Next.js, Astro, or a single HTML tag. (`sha: c0db8a4`) |
 | **skills** | [benjitaylor/skills](https://github.com/benjitaylor/skills) | `development/architecture` | StageShow presentation framework and live product demo skill suite by Benji Taylor. (`sha: 299140f`) |
 | **career-ops** | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | `marketing-growth/distribution-outreach` | Career development skills: resume tailoring, interview prep, job application tracking, and career operations. (`sha: 96fa39b`) |
 | **motion-graphics-skills** | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | `media-video/motion-graphics` | Motion graphics design skills: animated charts, Apple-style launch films, milestone reveals, and kinetic typography. (`sha: 229022e`) |
@@ -119,6 +121,7 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **agent-skills** | [convex/agent-skills](https://github.com/convex/agent-skills) | `development/backend-api` | Convex backend intelligence: real-time schema design, reactive queries, indexing, and sync functions. (`sha: f60629d`) |
 | **marketingskills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `marketing-growth/distribution-outreach` | Corey Haines' marketing skills: landing page conversion, cold email copywriting, ad creatives, and A/B testing. (`sha: 1f83744`) |
 | **crewAI** | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | `ai-agents/agent-frameworks` | Framework for orchestrating autonomous role-playing AI agents and structured multi-agent workflows. (`sha: 758b2c1`) |
+| **css-doodle** | [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) | `design/web-design` | Web component for generative visual art, CSS patterns, and creative coding directly in stylesheets. (`sha: 3b5b91e`) |
 | **animate** | [cth9191/animate](https://github.com/cth9191/animate) | `media-video/code-to-video` | Procedural single-file HTML5 canvas animation skill with 7 built-in styles, storyboarding, beat-mapped timing, and MP4 export. (`sha: 7e5eb56`) |
 | **lenis** | [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | `design/3d-animation` | Smooth scroll library designed to normalize scroll physics and power seamless scroll-driven animations. (`sha: bd89165`) |
 | **liquid-glass-js** | [dashersw/liquid-glass-js](https://github.com/dashersw/liquid-glass-js) | `design/3d-animation` | Liquid glass and glassmorphism rendering library utilizing canvas shaders and dynamic backdrop blurs. (`sha: 78cb6cc`) |
@@ -129,6 +132,7 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **skills** | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `design/3d-animation` | Emil Kowalski's core animation skill suite: gestures, choreography, performance tuning, and design engineering. (`sha: 64eb3de`) |
 | **sonner** | [emilkowalski/sonner](https://github.com/emilkowalski/sonner) | `design/web-design` | An opinionated, silky-smooth toast notification component for React with spring animations and stacked gestures. (`sha: 8e4662b`) |
 | **vaul** | [emilkowalski/vaul](https://github.com/emilkowalski/vaul) | `design/web-design` | Unstyled, highly performant iOS-style drawer / bottom sheet component for React with physics-based gesture handling. (`sha: 3e97aac`) |
+| **dimensional-drawing** | [enesozturk/dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) | `design/app-ui-ux` | Agent skill generating Apple-style technical dimensional drawings of UI components with paddings, radii, and exploded layers. (`sha: 5c45743`) |
 | **rust-anything** | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | `development/tools-testing` | Incremental migration CLI/MCP for profiling, bridging, recording, porting, diffing, benching, and gating TS/JS/Python/C/Go apps to Rust. (`sha: b6bc1c3`) |
 | **open-seo** | [every-app/open-seo](https://github.com/every-app/open-seo) | `marketing-growth/seo-analytics` | Full-stack SEO intelligence: AI search visibility audits, keyword clustering, competitive gaps, and SERP telemetry. (`sha: 2df84ff`) |
 | **skills** | [expo/skills](https://github.com/expo/skills) | `development/mobile-frameworks` | Official Expo skill suite: EAS builds, Router v4, native modules, OTA updates, and store deployments. (`sha: dfdebcc`) |
@@ -138,6 +142,8 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **claudedesignskills** | [freshtechbro/claudedesignskills](https://github.com/freshtechbro/claudedesignskills) | `design/3d-animation` | Curated collection of 90+ design and web animation skills for Claude Code and coding agents. (`sha: 1da73fe`) |
 | **gstack** | [garrytan/gstack](https://github.com/garrytan/gstack) | `development/tools-testing` | Garry Tan's full engineering stack: office hours, CEO plan review, eng manager review, QA, and ship pipeline. (`sha: a15a0de`) |
 | **skills** | [gencraft-labs/skills](https://github.com/gencraft-labs/skills) | `media-video/video-editing` | AI video editing, avatar generation, face swap, style transfer, and generative visual production skills. (`sha: 5d625f5`) |
+| **tegaki** | [gkurt/tegaki](https://github.com/gkurt/tegaki) | `design/3d-animation` | Stroke-order handwriting and calligraphy text animation library for the web supporting any font or text. (`sha: bf18556`) |
+| **glsl-studies** | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | `design/3d-animation` | 1,000 procedural graphics studies in GLSL ES 3.00 for WebGL2 covering raymarching, SDFs, materials, and atmospheric optics. (`sha: fbd8580`) |
 | **api-anything** | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | `security-reverse/reverse-engineering` | Turn any GUI website into a callable typed API by capturing network calls and synthesizing replay clients. (`sha: 79e4eef`) |
 | **agents-cli** | [google/agents-cli](https://github.com/google/agents-cli) | `ai-agents/agent-frameworks` | Google Agent Development Kit (ADK) CLI code generation, tool templates, and agent orchestration. (`sha: 6eedbdc`) |
 | **elephant-goldfish-model** | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | `ai-agents/agent-memory-eval` | Google research repository on multi-agent memory consolidation, long-context retention, and drift pruning. (`sha: 72d06f5`) |
@@ -161,8 +167,11 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **anime** | [juliangarnier/anime](https://github.com/juliangarnier/anime) | `design/3d-animation` | Lightweight JavaScript animation engine with simple API for CSS properties, SVG, DOM attributes, and JS objects. (`sha: 01b81be`) |
 | **ffmpeg-skill** | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | `media-video/video-editing` | Local video editing toolkit for coding agents with 42 FFmpeg tools, Whisper transcription, loudness normalization, and MCP server. (`sha: 6e452fe`) |
 | **reverse-api-engineer** | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | `security-reverse/reverse-engineering` | Reverse engineering toolkit for mobile apps and private web endpoints to extract schemas and auth flows. (`sha: e3aae74`) |
+| **looseleaf** | [kevintngo/looseleaf](https://github.com/kevintngo/looseleaf) | `design/web-design` | Hand-drawn paper-aesthetic shadcn/ui registry: 123 accessible React + Radix + Tailwind v4 components and 61 blocks. (`sha: 4bdb647`) |
 | **ghost-editor** | [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) | `media-video/video-editing` | Distraction-free markdown content editor with rich formatting, instant preview, and clean export. (`sha: ce17272`) |
 | **lemo-opuscar** | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | `ai-agents/prompt-engineering` | Automated workflow and agent tool discovery plugin for Claude Code and LLM workbenches. (`sha: 3a7132b`) |
+| **cloud-lab** | [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) | `design/3d-animation` | Real-time volumetric clouds in WebGL 2 with seeded formations, animated airflow, and lighting pipeline. (`sha: ca81df1`) |
+| **hairline** | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | `design/3d-animation` | Thirty-three interactive isometric SVG line figures that respond to the pointer for React and vanilla DOM. (`sha: 034f4bf`) |
 | **superpowers** | [magentosh/superpowers](https://github.com/magentosh/superpowers) | `ai-agents/agent-frameworks` | Extended agent superpowers collection for autonomous content pipelines, automation, and tooling. (`sha: becc256`) |
 | **skills** | [mattpocock/skills](https://github.com/mattpocock/skills) | `development/architecture` | Matt Pocock's software engineering skill suite: TypeScript advice, architecture review, grilling, and wayfinder. (`sha: 5863806`) |
 | **astryx** | [meta/astryx](https://github.com/meta/astryx) | `ai-agents/agent-memory-eval` | Meta Astryx static analysis and security verification framework for autonomous agent actions. (`sha: 31ca826`) |
@@ -183,6 +192,7 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **superpowers** | [obra/superpowers](https://github.com/obra/superpowers) | `ai-agents/agent-frameworks` | Agent superpowers suite: parallel dispatch, systematic debugging, brainstorming, and verification gates. (`sha: 22f0b46`) |
 | **oil-motion** | [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) | `design/3d-animation` | Motion choreography and kinetic typography presets for expressive visual storytelling. (`sha: 07e31f2`) |
 | **whisper** | [openai/whisper](https://github.com/openai/whisper) | `media-video/video-editing` | OpenAI general-purpose speech recognition model for local audio transcription and subtitle generation. (`sha: 8609812`) |
+| **maptoposter** | [originalankur/maptoposter](https://github.com/originalankur/maptoposter) | `design/app-ui-ux` | Minimalist city map poster generator turning OpenStreetMap data into styled printable visual artwork with Python. (`sha: 6d03069`) |
 | **watch-skill** | [oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) | `ai-agents/vision-multimodal` | Visual monitoring and screen inspection skills enabling agents to ask questions with real visual evidence. (`sha: f1317c8`) |
 | **liquid-logo** | [paper-design/liquid-logo](https://github.com/paper-design/liquid-logo) | `design/app-ui-ux` | Fluid SVG and canvas logo animation system inspired by Apple Liquid Glass and reactive motion. (`sha: 689bb38`) |
 | **impeccable** | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | `design/web-design` | Frontend design craft checklist ensuring visual hierarchy, baseline rhythm, micro-typography, and polished details. (`sha: d41d986`) |
@@ -198,6 +208,7 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **expo-dynamic-notifications** | [rit3zh/expo-dynamic-notifications](https://github.com/rit3zh/expo-dynamic-notifications) | `development/mobile-frameworks` | Dynamic push notification handler and background task orchestrator for Expo and React Native apps. (`sha: 5de059a`) |
 | **antigravity-skills** | [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) | `ai-agents/agent-frameworks` | Comprehensive vault of agent skills ported and optimized for Google Antigravity covering full-stack architecture, testing, and operations. (`sha: 2ee2cf7`) |
 | **shadergradient** | [ruucm/shadergradient](https://github.com/ruucm/shadergradient) | `design/3d-animation` | Interactive 3D gradient generator with WebGL shaders for fluid, living canvas backgrounds. (`sha: 68bdd74`) |
+| **spectral.js** | [rvanwijnen/spectral.js](https://github.com/rvanwijnen/spectral.js) | `design/app-ui-ux` | Paint-like pigment color mixing and gradient library based on Kubelka-Munk spectral theory. (`sha: bb2b05c`) |
 | **ip-as-logo-skill** | [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) | `design/app-ui-ux` | Autonomous IP character and brand logo design skill specializing in memorable mascot identity craft. (`sha: 6e808f3`) |
 | **skills** | [scenario-labs/skills](https://github.com/scenario-labs/skills) | `ai-agents/agent-frameworks` | Comprehensive agent skills library for scenario testing, synthetic data generation, and QA simulations. (`sha: 94cab3f`) |
 | **awesome-notebookLM-prompts** | [serenakeyitan/awesome-notebookLM-prompts](https://github.com/serenakeyitan/awesome-notebookLM-prompts) | `ai-agents/prompt-engineering` | Curated prompt library for Google NotebookLM source synthesis, study guides, and audio overviews. (`sha: 20e4f95`) |
@@ -222,6 +233,7 @@ Complete inventory of all **160 unique repositories** with verified commit SHAs:
 | **next.js** | [vercel/next.js](https://github.com/vercel/next.js) | `development/backend-api` | Next.js full-stack React framework featuring App Router, Server Components, SSR, and edge runtime. (`sha: 0a520df`) |
 | **pentagi** | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | `security-reverse/security-audit` | Autonomous penetration testing agent for reconnaissance, vulnerability scanning, and security assessment. (`sha: cffed94`) |
 | **anatomy** | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | `design/app-ui-ux` | Atomic interface anatomy guide breaking down component seams, interactive states, and layout semantics. (`sha: 1482e84`) |
+| **pixelcore** | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | `design/3d-animation` | Agent skill for creating pixel art games, sprites, and retro frame-by-frame animations. (`sha: d136d71`) |
 | **spell-ui** | [xxtomm/spell-ui](https://github.com/xxtomm/spell-ui) | `design/web-design` | Expressive, animated UI component library designed for high-impact interactions and creative web applications. (`sha: a6441b7`) |
 | **yt-dlp** | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | `media-video/video-editing` | Command-line media downloader extracting video, audio, subtitles, chapters, and metadata from 1000+ supported sites. (`sha: 525b8eb`) |
 | **design-dna** | [zanwei/design-dna](https://github.com/zanwei/design-dna) | `design/app-ui-ux` | Design DNA extraction system for reverse-engineering aesthetics, type scale, and visual identity from references. (`sha: 593e39b`) |
