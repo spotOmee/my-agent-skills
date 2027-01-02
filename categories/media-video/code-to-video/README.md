@@ -6,6 +6,7 @@
 | Skill Name | Repository Link | Description & Verified Commit |
 | :--- | :--- | :--- |
 | **anything2explainer** | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Turn any topic or document into a narrated dark-canvas motion graphics explainer video with Remotion and edge-tts / Kokoro voiceover. (`sha: 4f73818`) |
+| **3d-animator-lite** | [codesiddhant/3d-animator-lite](https://github.com/codesiddhant/3d-animator-lite) | Procedural text-to-3D animation skill (Three.js + GLSL shaders) rendering seamless looping 1080p MP4 shots with ocean, sky, rain, mist, and lightning. (`sha: 65f16e6`) |
 | **animate** | [cth9191/animate](https://github.com/cth9191/animate) | Procedural single-file HTML5 canvas animation skill with 7 built-in styles, storyboarding, beat-mapped timing, and MP4 export. (`sha: 7e5eb56`) |
 | **claude-remotion-skill** | [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) | Full-suite Remotion video editing and motion graphics skill teaching agents programmatic React composition, captions, and sound design. (`sha: 1dcbe5e`) |
 | **hyperframes** | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Code-to-video production framework generating dynamic motion graphics, changelog videos, and reels from code. (`sha: 2d96e28`) |

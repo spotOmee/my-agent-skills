@@ -2,7 +2,7 @@
   "version": "2.0",
   "repo": "my-agent-skills",
   "owner": "spotOmee",
-  "total_repositories": 172,
+  "total_repositories": 174,
   "total_categories": 21,
   "routing_map": {
     "design": {
@@ -44,9 +44,12 @@
           "branding",
           "dimensional drawing",
           "color mixing",
-          "map poster"
+          "map poster",
+          "ui interactions",
+          "open-ui",
+          "motion patterns"
         ],
-        "repository_count": 16
+        "repository_count": 17
       },
       "3d_animation": {
         "headline": "Design: 3D Scenes & Interactive Web Animations",
@@ -249,9 +252,12 @@
           "remotion-skills",
           "animate",
           "canvas",
-          "render"
+          "render",
+          "3d-animator",
+          "three.js",
+          "3d video"
         ],
-        "repository_count": 9
+        "repository_count": 10
       }
     },
     "development": {

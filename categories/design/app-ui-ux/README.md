@@ -5,6 +5,7 @@
 
 | Skill Name | Repository Link | Description & Verified Commit |
 | :--- | :--- | :--- |
+| **open-ui** | [21ar/open-ui](https://github.com/21ar/open-ui) | Curated library of 2,400+ real-world UI interaction recordings from 500+ apps with per-interaction DESIGN.md guides and AI lookup index. (`sha: 0893fb6`) |
 | **appllama-skills** | [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) | Full-stack mobile app design and code generation skills tailored for Appllama agents and cross-platform apps. (`sha: dd5caae`) |
 | **hallmark** | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | AI-native landing page and visual interface patterns benchmarked for conversion, speed, and visual appeal. (`sha: 04977e1`) |
 | **ui-prompt-library** | [P-r-e-m-i-u-m/ui-prompt-library](https://github.com/P-r-e-m-i-u-m/ui-prompt-library) | High-craft UI prompt engineering library for generative UI systems, visual ideation, and responsive layouts. (`sha: 482a321`) |

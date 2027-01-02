@@ -2,9 +2,9 @@
 
 [![skills.sh compatible](https://img.shields.io/badge/skills.sh-compatible-00D084?style=flat-square&logo=terminal)](https://skills.sh)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
-[![Active Skills](https://img.shields.io/badge/skills-172%20verified-orange.svg?style=flat-square)](skills_index.json)
+[![Active Skills](https://img.shields.io/badge/skills-174%20verified-orange.svg?style=flat-square)](skills_index.json)
 
-> Curated index of 172 high-craft developer, design, AI agent, video, marketing, and security skills for autonomous coding agents with commit-pinned ephemeral routing.
+> Curated index of 174 high-craft developer, design, AI agent, video, marketing, and security skills for autonomous coding agents with commit-pinned ephemeral routing.
 
 > 🛠️ **Local Tools Inventory:** See [my_tool's/README.md](my_tool%27s/README.md) for all active CLI tools, repos, versions, and URLs.
 
@@ -40,7 +40,7 @@ This repository serves as the single source of truth for all verified agent skil
 | **AI & Multi-Agent Systems** | `prompt-engineering` | Meta-prompt optimization, Google NotebookLM synthesis, anti-AI content styling, and LoRA fine-tuning. | **6** | [View Manifest](categories/ai-agents/prompt-engineering/README.md) |
 | **AI & Multi-Agent Systems** | `vision-multimodal` | Screen recording inspection, visual question answering with evidence, bounding-box detection, and OCR. | **2** | [View Manifest](categories/ai-agents/vision-multimodal/README.md) |
 | **Design & UI/UX** | `3d-animation` | Three.js 3D environments, WebGL shaders, GSAP timelines, Framer Motion springs, and kinetic micro-interactions. | **29** | [View Manifest](categories/design/3d-animation/README.md) |
-| **Design & UI/UX** | `app-ui-ux` | Mobile design systems, layout architecture, typography harmony, and heuristics that eliminate AI slop. | **16** | [View Manifest](categories/design/app-ui-ux/README.md) |
+| **Design & UI/UX** | `app-ui-ux` | Mobile design systems, layout architecture, typography harmony, and heuristics that eliminate AI slop. | **17** | [View Manifest](categories/design/app-ui-ux/README.md) |
 | **Design & UI/UX** | `apple-ui` | Apple Human Interface Guidelines, iOS, iPadOS, macOS, visionOS, and SwiftUI craft for precision interfaces. | **2** | [View Manifest](categories/design/apple-ui/README.md) |
 | **Design & UI/UX** | `web-design` | Accessible design systems, Radix UI, Tailwind CSS, component kits, and publication-quality web interfaces. | **16** | [View Manifest](categories/design/web-design/README.md) |
 | **Development & Engineering** | `architecture` | Deep module interfaces, clean seams, testable boundaries, TypeScript craft, and build-your-own fundamentals. | **4** | [View Manifest](categories/development/architecture/README.md) |
@@ -49,7 +49,7 @@ This repository serves as the single source of truth for all verified agent skil
 | **Development & Engineering** | `tools-testing` | Full-lifecycle engineering review, automated browser QA, YC office hours forcing questions, and in-browser dev environments. | **10** | [View Manifest](categories/development/tools-testing/README.md) |
 | **Marketing & Growth** | `distribution-outreach` | Cold email copywriting, LinkedIn organic reach, Reddit market intelligence, startup launch hubs, and creator economics. | **8** | [View Manifest](categories/marketing-growth/distribution-outreach/README.md) |
 | **Marketing & Growth** | `seo-analytics` | AI search visibility audits, keyword clustering, Ahrefs telemetry, technical SEO, and programmatic search architecture. | **3** | [View Manifest](categories/marketing-growth/seo-analytics/README.md) |
-| **Media & Video** | `code-to-video` | Create real MP4 videos and kinetic motion sequences programmatically using React, HTML/CSS, and Hyperframes. | **9** | [View Manifest](categories/media-video/code-to-video/README.md) |
+| **Media & Video** | `code-to-video` | Create real MP4 videos and kinetic motion sequences programmatically using React, HTML/CSS, and Hyperframes. | **10** | [View Manifest](categories/media-video/code-to-video/README.md) |
 | **Media & Video** | `motion-graphics` | LottieFiles vector graphics, Apple-style product launch films, animated charts, and kinetic choreography. | **8** | [View Manifest](categories/media-video/motion-graphics/README.md) |
 | **Media & Video** | `video-editing` | Non-linear video editing, AI avatar generation, talking head recuts, face swaps, and generative diffusion workflows. | **13** | [View Manifest](categories/media-video/video-editing/README.md) |
 | **Security & Reverse Engineering** | `reverse-engineering` | Reverse Engineering Anything (REA) multi-platform decompilation, API extraction, and Firecrawl web scraping. | **6** | [View Manifest](categories/security-reverse/reverse-engineering/README.md) |
@@ -63,10 +63,11 @@ This repository serves as the single source of truth for all verified agent skil
 
 ## Master Skill & Repository Directory
 
-Complete inventory of all **172 unique repositories** with verified commit SHAs:
+Complete inventory of all **174 unique repositories** with verified commit SHAs:
 
 | Skill Name | Repository Link | Category | Description & Verified Commit |
 | :--- | :--- | :--- | :--- |
+| **open-ui** | [21ar/open-ui](https://github.com/21ar/open-ui) | `design/app-ui-ux` | Curated library of 2,400+ real-world UI interaction recordings from 500+ apps with per-interaction DESIGN.md guides and AI lookup index. (`sha: 0893fb6`) |
 | **magic-mcp** | [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) | `design/web-design` | Model Context Protocol server for searching, previewing, and integrating 21st.dev modern web components. (`sha: 6b5299e`) |
 | **MiroFish** | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | `ai-agents/agent-frameworks` | Autonomous multi-agent research and reasoning framework with recursive self-correction. (`sha: 7657031`) |
 | **claude-seo** | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | `marketing-growth/seo-analytics` | Comprehensive SEO skill suite: Ahrefs, Bing Webmaster, Google Search Console, Matomo, PostHog, and programmatic SEO. (`sha: 468ed5b`) |
@@ -117,6 +118,7 @@ Complete inventory of all **172 unique repositories** with verified commit SHAs:
 | **pretext** | [chenglou/pretext](https://github.com/chenglou/pretext) | `design/web-design` | Lightweight, zero-dependency Pretext-native HTML/CSS dynamic layout and reflow engine with zero overhead. (`sha: 0d102a5`) |
 | **security-audit-skill** | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | `security-reverse/security-audit` | Cloudflare security auditing skill: OWASP Top 10 analysis, threat modeling, and misconfiguration detection. (`sha: c1c8a8c`) |
 | **build-your-own-x** | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | `development/architecture` | Master programming by recreating your own Git, Docker, SQLite, Redis, OS, or compiler from scratch. (`sha: b2daa23`) |
+| **3d-animator-lite** | [codesiddhant/3d-animator-lite](https://github.com/codesiddhant/3d-animator-lite) | `media-video/code-to-video` | Procedural text-to-3D animation skill (Three.js + GLSL shaders) rendering seamless looping 1080p MP4 shots with ocean, sky, rain, mist, and lightning. (`sha: 65f16e6`) |
 | **awesome-codex-skills** | [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | `ai-agents/agent-frameworks` | Curated collection of 800+ specialized coding, scraping, debugging, and productivity skills. (`sha: 0930e13`) |
 | **agent-skills** | [convex/agent-skills](https://github.com/convex/agent-skills) | `development/backend-api` | Convex backend intelligence: real-time schema design, reactive queries, indexing, and sync functions. (`sha: f60629d`) |
 | **marketingskills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `marketing-growth/distribution-outreach` | Corey Haines' marketing skills: landing page conversion, cold email copywriting, ad creatives, and A/B testing. (`sha: 1f83744`) |
